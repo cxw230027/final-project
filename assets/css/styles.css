@@ -1,5 +1,69 @@
 /* styles.css */
 
 * {
-	font-family: Arial;
+	font-family: Montserrat, sans-serif;
+}
+
+
+body {
+	background-color: #1b1b1b;
+	margin: 0;
+
+	min-height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+
+.content{
+	width: 100%;
+	max-width: 760px;
+	padding: 20px;
+	text-align: center;
+}
+
+p{
+	text-align: center;
+	color: white;
+}
+
+h1{
+	text-align: center;
+}
+
+.rainbowtext{
+	display: inline-block;
+	background-image: linear-gradient(to right, red, orange, yellow, green, blue, indigo, violet);
+	background-clip: text;
+	-webkit-background-clip: text;
+	color: transparent;
+}
+
+.color-squares{
+	display: flex;
+	justify-content: center;
+	gap: 10px;
+	margin: 40px;	
+}
+.square1, .square2, .square3, .square4, .square5{
+	width: 100px;
+	height: 100px;
+	border-radius: 10px;
+}
+
+.square1{
+	background-color: rgb(5, 150, 150);
+}
+.square2{
+	background-color: rgb(61, 8, 3);
+}
+.square3{
+	background-color: rgb(9, 143, 9);
+}
+.square4{
+	background-color: rgb(132, 98, 223);
+}
+.square5{
+	background-color: rgb(168, 16, 130);
 }
